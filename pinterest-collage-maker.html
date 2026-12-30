@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinterest Collage Maker — Free Photo Collage for Pins</title>
+<meta name="description" content="Combine your photos into a Pinterest-ready collage. Choose a layout, set spacing and background, reorder by dragging, and download as JPG or PNG.">
+<meta name="keywords" content="pinterest collage maker, photo collage maker, collage for pinterest, pin collage">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://huain12.github.io/pinterest-tools/pinterest-collage-maker.html">
+<meta name="theme-color" content="#e60023">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pinterest Tools">
+<meta property="og:title" content="Pinterest Collage Maker — Free Photo Collage for Pins">
+<meta property="og:description" content="Combine your photos into a Pinterest-ready collage. Choose a layout, set spacing and background, reorder by dragging, and download as JPG or PNG.">
+<meta property="og:url" content="https://huain12.github.io/pinterest-tools/pinterest-collage-maker.html">
+<meta property="og:image" content="https://huain12.github.io/pinterest-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pinterest Collage Maker — Free Photo Collage for Pins">
+<meta name="twitter:description" content="Combine your photos into a Pinterest-ready collage. Choose a layout, set spacing and background, reorder by dragging, and download as JPG or PNG.">
+<meta name="twitter:image" content="https://huain12.github.io/pinterest-tools/og-image.png">
+<link rel="stylesheet" href="assets/styles.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pinterest Collage Maker", "url": "https://huain12.github.io/pinterest-tools/pinterest-collage-maker.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Combine your photos into a Pinterest-ready collage. Choose a layout, set spacing and background, reorder by dragging, and download as JPG or PNG."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/pinterest-tools/"}, {"@type": "ListItem", "position": 2, "name": "Pinterest Collage Maker", "item": "https://huain12.github.io/pinterest-tools/pinterest-collage-maker.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What size is the finished collage?", "acceptedAnswer": {"@type": "Answer", "text": "Every collage exports at 1000 px wide, which matches Pinterest's recommended pin width. Height depends on the layout you choose."}}, {"@type": "Question", "name": "Are my photos uploaded to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. The collage is built entirely in your browser with canvas. Your images never leave your device."}}, {"@type": "Question", "name": "How many photos can I use?", "acceptedAnswer": {"@type": "Answer", "text": "Layouts hold between two and six photos. Extra photos stay in the thumbnail row so you can swap them in by dragging."}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">P</span>Pinterest<em>Tools</em></a>
+<button class="burger" aria-label="Menu">☰</button>
+<nav class="main">
+<a href="index.html">Home</a>
+<a href="pinterest-image-downloader.html">Downloader</a>
+<a href="pinterest-collage-maker.html">Collage</a>
+<a href="pinterest-pin-resizer.html">Resizer</a>
+<a href="pinterest-hashtag-generator.html">Hashtags</a>
+<a href="pinterest-title-description-generator.html">Titles</a>
+</nav>
+<button class="theme-btn" aria-label="Toggle dark mode">☾</button>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › Pinterest Collage Maker</nav>
+<div class="tool-hero"><span class="eyebrow">Free Pinterest tool</span>
+<h1>Pinterest Collage Maker</h1><p class="lead">Turn a set of photos into one save-worthy pin. Pick a layout, arrange the order, and export at 1000 px wide.</p></div>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+
+<div class="panel">
+<div class="drop" id="col-drop"><b>Drop your photos here</b> or click to choose files
+<input type="file" id="col-file" accept="image/*" multiple></div>
+<div class="thumbs" id="col-thumbs"></div>
+<label class="f">Layout</label>
+<div class="presets">
+<button class="preset" type="button" data-layout="side2">2 side by side</button>
+<button class="preset on" type="button" data-layout="grid4">4 grid</button>
+<button class="preset" type="button" data-layout="grid6">6 grid</button>
+<button class="preset" type="button" data-layout="strip3">3 vertical</button>
+<button class="preset" type="button" data-layout="wide3">3 across</button>
+</div>
+<div class="row">
+<div><label class="f" for="col-gap">Spacing</label><input type="range" id="col-gap" min="0" max="60" value="16"></div>
+<div style="flex:none"><label class="f" for="col-bg">Background</label><input type="color" id="col-bg" value="#ffffff"></div>
+</div>
+<div class="msg" id="col-msg" role="status"></div>
+<div class="out" id="col-out">
+<canvas class="preview" id="col-canvas" width="1000" height="1032" style="margin-top:8px"></canvas>
+<div class="row" style="margin-top:18px">
+<button class="btn" id="col-jpg" type="button">Download JPG</button>
+<button class="btn ghost" id="col-png" type="button">Download PNG</button>
+</div></div>
+</div>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+<section class="block"><div class="sec-head"><h2>How to use the Pinterest Collage Maker</h2></div>
+<div class="steps"><div class="step"><div class="n">1</div><p>Upload two or more of your photos.</p></div><div class="step"><div class="n">2</div><p>Choose a layout and adjust spacing and background colour.</p></div><div class="step"><div class="n">3</div><p>Drag the thumbnails to reorder, then download as JPG or PNG.</p></div></div></section>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+<section class="block alt" style="border-radius:22px;padding:36px 28px">
+<div class="sec-head"><h2>Related tools</h2><p>More free utilities for your next pin.</p></div>
+<div class="popular"><a class="chip" href="pinterest-image-downloader.html">Pinterest Image Downloader</a><a class="chip" href="pinterest-pin-resizer.html">Pinterest Pin Resizer</a><a class="chip" href="pinterest-hashtag-generator.html">Pinterest Hashtag Generator</a><a class="chip" href="pinterest-title-description-generator.html">Pinterest Title & Description Generator</a></div></section>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+</div>
+<section class="block"><div class="wrap"><div class="sec-head"><h2>Frequently asked questions</h2></div><div class="faq"><details><summary>What size is the finished collage?</summary><p>Every collage exports at 1000 px wide, which matches Pinterest&#x27;s recommended pin width. Height depends on the layout you choose.</p></details><details><summary>Are my photos uploaded to a server?</summary><p>No. The collage is built entirely in your browser with canvas. Your images never leave your device.</p></details><details><summary>How many photos can I use?</summary><p>Layouts hold between two and six photos. Extra photos stay in the thumbnail row so you can swap them in by dragging.</p></details></div></div></section>
+<div class="wrap"><div class="ad-slot"></div>
+<div class="ad-slot"></div></div>
+</main><footer class="site"><div class="wrap">
+<div class="cols">
+<div class="brand"><a class="logo" href="index.html"><span class="mark">P</span>Pinterest<em>Tools</em></a>
+<p>Free browser-based utilities for people who publish on Pinterest. Your images are processed on your own device.</p></div>
+<div><h4>Tools</h4>
+<a href="pinterest-image-downloader.html">Image Downloader</a>
+<a href="pinterest-collage-maker.html">Collage Maker</a>
+<a href="pinterest-pin-resizer.html">Pin Resizer</a>
+<a href="pinterest-hashtag-generator.html">Hashtag Generator</a>
+<a href="pinterest-title-description-generator.html">Title &amp; Description</a></div>
+<div><h4>More free tools</h4>
+<a href="https://huain12.github.io/youtube-tools/">YouTube Tools</a>
+<a href="https://huain12.github.io/x-tools/">X Tools</a>
+<a href="https://huain12.github.io/facebook-tools/">Facebook Tools</a>
+<a href="https://huain12.github.io/mp3-tools/">MP3 Tools</a>
+<a href="https://huain12.github.io/mp4-tools/">MP4 Tools</a>
+<a href="https://huain12.github.io/transcriptpro/">TranscriptPro</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About</a><a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 Pinterest Tools. Not affiliated with Pinterest, Inc.</span>
+<span>Made for creators, bloggers and small shops.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/ads.js"></script>
+</body></html>

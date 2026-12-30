@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pinterest Pin Resizer — Resize Images to 1000 × 1500 Free</title>
+<meta name="description" content="Resize any image to Pinterest pin size. 1000 × 1500 preset, custom dimensions, drag to position, zoom, and download JPG or PNG.">
+<meta name="keywords" content="pinterest pin resizer, resize image for pinterest, 1000x1500 pin size, pinterest image size">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://huain12.github.io/pinterest-tools/pinterest-pin-resizer.html">
+<meta name="theme-color" content="#e60023">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pinterest Tools">
+<meta property="og:title" content="Pinterest Pin Resizer — Resize Images to 1000 × 1500 Free">
+<meta property="og:description" content="Resize any image to Pinterest pin size. 1000 × 1500 preset, custom dimensions, drag to position, zoom, and download JPG or PNG.">
+<meta property="og:url" content="https://huain12.github.io/pinterest-tools/pinterest-pin-resizer.html">
+<meta property="og:image" content="https://huain12.github.io/pinterest-tools/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pinterest Pin Resizer — Resize Images to 1000 × 1500 Free">
+<meta name="twitter:description" content="Resize any image to Pinterest pin size. 1000 × 1500 preset, custom dimensions, drag to position, zoom, and download JPG or PNG.">
+<meta name="twitter:image" content="https://huain12.github.io/pinterest-tools/og-image.png">
+<link rel="stylesheet" href="assets/styles.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pinterest Pin Resizer", "url": "https://huain12.github.io/pinterest-tools/pinterest-pin-resizer.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Resize any image to Pinterest pin size. 1000 \u00d7 1500 preset, custom dimensions, drag to position, zoom, and download JPG or PNG."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/pinterest-tools/"}, {"@type": "ListItem", "position": 2, "name": "Pinterest Pin Resizer", "item": "https://huain12.github.io/pinterest-tools/pinterest-pin-resizer.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best Pinterest pin size?", "acceptedAnswer": {"@type": "Answer", "text": "Pinterest recommends a 2:3 ratio, and 1000 \u00d7 1500 px is the standard. Taller pins get cropped in the feed, so avoid going beyond 1:2.1 (1000 \u00d7 2100)."}}, {"@type": "Question", "name": "Will resizing blur my image?", "acceptedAnswer": {"@type": "Answer", "text": "If your source image is smaller than the target size it will soften when enlarged. Start with the largest original you have."}}, {"@type": "Question", "name": "Fill or fit \u2014 which should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Fill crops the image to cover the whole pin. Fit keeps the entire image and pads the edges with your chosen background colour."}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="mark">P</span>Pinterest<em>Tools</em></a>
+<button class="burger" aria-label="Menu">☰</button>
+<nav class="main">
+<a href="index.html">Home</a>
+<a href="pinterest-image-downloader.html">Downloader</a>
+<a href="pinterest-collage-maker.html">Collage</a>
+<a href="pinterest-pin-resizer.html">Resizer</a>
+<a href="pinterest-hashtag-generator.html">Hashtags</a>
+<a href="pinterest-title-description-generator.html">Titles</a>
+</nav>
+<button class="theme-btn" aria-label="Toggle dark mode">☾</button>
+</div></header>
+<main><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › Pinterest Pin Resizer</nav>
+<div class="tool-hero"><span class="eyebrow">Free Pinterest tool</span>
+<h1>Pinterest Pin Resizer</h1><p class="lead">Crop and resize your image to the exact dimensions Pinterest rewards — starting with the classic 1000 × 1500 pin.</p></div>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+
+<div class="panel">
+<div class="drop" id="rs-drop"><b>Drop your image here</b> or click to choose a file
+<input type="file" id="rs-file" accept="image/*"></div>
+<label class="f">Pin size presets</label>
+<div class="presets">
+<button class="preset on" type="button" data-preset="1000x1500">1000 × 1500 · standard pin</button>
+<button class="preset" type="button" data-preset="1000x1000">1000 × 1000 · square</button>
+<button class="preset" type="button" data-preset="1000x2100">1000 × 2100 · long pin</button>
+<button class="preset" type="button" data-preset="735x1102">735 × 1102 · classic</button>
+</div>
+<div class="row">
+<div><label class="f" for="rs-w">Width (px)</label><input type="number" id="rs-w" value="1000" min="50" max="4000"></div>
+<div><label class="f" for="rs-h">Height (px)</label><input type="number" id="rs-h" value="1500" min="50" max="4000"></div>
+<div><label class="f" for="rs-mode">Mode</label>
+<select id="rs-mode"><option value="fill">Fill (crop to cover)</option><option value="fit">Fit (whole image, padded)</option></select></div>
+<div style="flex:none"><label class="f" for="rs-bg">Background</label><input type="color" id="rs-bg" value="#ffffff"></div>
+</div>
+<label class="f" for="rs-zoom">Zoom</label>
+<input type="range" id="rs-zoom" min="50" max="300" value="100">
+<div class="msg" id="rs-msg" role="status"></div>
+<div class="out" id="rs-out">
+<p class="note">Output: <b id="rs-size">1000 × 1500 px</b> — drag the preview to position your image.</p>
+<canvas class="preview" id="rs-canvas" width="1000" height="1500" style="margin-top:12px;max-height:640px;width:auto"></canvas>
+<div class="row" style="margin-top:18px">
+<button class="btn" id="rs-jpg" type="button">Download JPG</button>
+<button class="btn ghost" id="rs-png" type="button">Download PNG</button>
+</div></div>
+</div>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+<section class="block"><div class="sec-head"><h2>How to use the Pinterest Pin Resizer</h2></div>
+<div class="steps"><div class="step"><div class="n">1</div><p>Upload your image.</p></div><div class="step"><div class="n">2</div><p>Pick a preset such as 1000 × 1500, or type custom dimensions.</p></div><div class="step"><div class="n">3</div><p>Drag to position, zoom if needed, then download JPG or PNG.</p></div></div></section>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+<section class="block alt" style="border-radius:22px;padding:36px 28px">
+<div class="sec-head"><h2>Related tools</h2><p>More free utilities for your next pin.</p></div>
+<div class="popular"><a class="chip" href="pinterest-image-downloader.html">Pinterest Image Downloader</a><a class="chip" href="pinterest-collage-maker.html">Pinterest Collage Maker</a><a class="chip" href="pinterest-hashtag-generator.html">Pinterest Hashtag Generator</a><a class="chip" href="pinterest-title-description-generator.html">Pinterest Title & Description Generator</a></div></section>
+<div class="ad-slot"></div>
+<div class="ad-slot"></div>
+</div>
+<section class="block"><div class="wrap"><div class="sec-head"><h2>Frequently asked questions</h2></div><div class="faq"><details><summary>What is the best Pinterest pin size?</summary><p>Pinterest recommends a 2:3 ratio, and 1000 × 1500 px is the standard. Taller pins get cropped in the feed, so avoid going beyond 1:2.1 (1000 × 2100).</p></details><details><summary>Will resizing blur my image?</summary><p>If your source image is smaller than the target size it will soften when enlarged. Start with the largest original you have.</p></details><details><summary>Fill or fit — which should I use?</summary><p>Fill crops the image to cover the whole pin. Fit keeps the entire image and pads the edges with your chosen background colour.</p></details></div></div></section>
+<div class="wrap"><div class="ad-slot"></div>
+<div class="ad-slot"></div></div>
+</main><footer class="site"><div class="wrap">
+<div class="cols">
+<div class="brand"><a class="logo" href="index.html"><span class="mark">P</span>Pinterest<em>Tools</em></a>
+<p>Free browser-based utilities for people who publish on Pinterest. Your images are processed on your own device.</p></div>
+<div><h4>Tools</h4>
+<a href="pinterest-image-downloader.html">Image Downloader</a>
+<a href="pinterest-collage-maker.html">Collage Maker</a>
+<a href="pinterest-pin-resizer.html">Pin Resizer</a>
+<a href="pinterest-hashtag-generator.html">Hashtag Generator</a>
+<a href="pinterest-title-description-generator.html">Title &amp; Description</a></div>
+<div><h4>More free tools</h4>
+<a href="https://huain12.github.io/youtube-tools/">YouTube Tools</a>
+<a href="https://huain12.github.io/x-tools/">X Tools</a>
+<a href="https://huain12.github.io/facebook-tools/">Facebook Tools</a>
+<a href="https://huain12.github.io/mp3-tools/">MP3 Tools</a>
+<a href="https://huain12.github.io/mp4-tools/">MP4 Tools</a>
+<a href="https://huain12.github.io/transcriptpro/">TranscriptPro</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About</a><a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
+</div>
+<div class="copy"><span>© 2026 Pinterest Tools. Not affiliated with Pinterest, Inc.</span>
+<span>Made for creators, bloggers and small shops.</span></div>
+</div></footer>
+<script src="assets/app.js"></script>
+<script src="assets/tools.js"></script>
+<script src="assets/ads.js"></script>
+</body></html>

@@ -1,0 +1,20 @@
+{
+  "name": "Pinterest Tools",
+  "short_name": "Pin Tools",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fffdfb",
+  "theme_color": "#e60023",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
